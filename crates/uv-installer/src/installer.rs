@@ -79,7 +79,7 @@ impl<'a> Installer<'a> {
         }
     }
 
-    /// Order the prepared wheels by their runtime dependencies in this [`Resolution`].
+    /// Use the dependencies in this [`Resolution`] to order wheel installation.
     #[must_use]
     pub fn with_resolution(self, resolution: &'a Resolution) -> Self {
         Self {
